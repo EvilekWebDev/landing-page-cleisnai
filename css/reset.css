@@ -1,0 +1,99 @@
+/* ==========================================================================
+   RESET CSS
+   Normaliza estilos entre navegadores para uma base consistente.
+   Baseado em abordagem moderna (Andy Bell-like) e normas W3C.
+   ========================================================================== */
+
+/* Remove margens e preenchimentos padrão de todos os elementos */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Define comportamento de scroll suave para a raiz do documento */
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+/* Melhora a legibilidade e a renderização de imagens */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Remove estilo padrão de links */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Remove estilo padrão de listas quando usadas sem semântica de lista */
+ul,
+ol {
+    list-style: none;
+}
+
+/* Botões e inputs herdam a tipografia do body */
+button,
+input,
+select,
+textarea {
+    font: inherit;
+    color: inherit;
+}
+
+/* Botão sem estilo nativo */
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Tabelas sem espaçamento duplo de células */
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* Remove a decoração padrão de fieldset */
+fieldset {
+    border: none;
+}
+
+/* Cabeçalhos não herdam margem que possa quebrar layouts */
+h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+    overflow-wrap: break-word;
+}
+
+/* Quebra de palavras em parágrafos */
+p {
+    overflow-wrap: break-word;
+}
+
+/* Remove o resumo padrão em alguns browsers */
+summary {
+    cursor: pointer;
+}
+
+/* Reduz movimento para usuários com prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

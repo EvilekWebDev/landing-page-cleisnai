@@ -1,0 +1,108 @@
+/* ==========================================================================
+   VARIÁVEIS CSS
+   Centraliza todas as cores, tipografia, espaçamentos e tokens de design.
+   Para trocar a identidade visual, edite apenas este arquivo.
+   ========================================================================== */
+
+:root {
+    /* ------------------------- PALETA PRINCIPAL (Verde/Azul) ---------------- */
+    /* Verde: remete à natureza, sustentabilidade, meio ambiente */
+    --color-primary: #1b8754;          /* Verde principal */
+    --color-primary-dark: #146640;     /* Verde escuro (hover/active) */
+    --color-primary-light: #2ea86b;    /* Verde claro (destaques) */
+
+    /* Azul: remete à água, confiança, sanidade */
+    --color-secondary: #1a5f7a;        /* Azul principal */
+    --color-secondary-dark: #11485c;   /* Azul escuro (hover/active) */
+    --color-secondary-light: #2a7a99;  /* Azul claro */
+
+    /* Cor de destaque/CTA */
+    --color-accent: #f4a300;           /* Amarelo mostarda (botões) */
+    --color-accent-dark: #d68b00;      /* Amarelo escuro (hover) */
+
+    /* ------------------------- CORES NEUTRAS -------------------------------- */
+    --color-white: #ffffff;
+    --color-bg: #f7faf8;               /* Fundo geral claro */
+    --color-bg-alt: #eef4f1;           /* Fundo alternativo (seções alternadas) */
+    --color-text: #1f2d2a;             /* Texto principal (cinza-escuro esverdeado) */
+    --color-text-muted: #5b6b67;       /* Texto secundário */
+    --color-border: #d8e3dd;           /* Bordas suaves */
+    --color-shadow: rgba(20, 50, 40, 0.08);
+
+    /* ------------------------- CORES DE ESTADO ------------------------------ */
+    --color-success: #1b8754;
+    --color-error: #c83a3a;
+    --color-warning: #d68b00;
+
+    /* ------------------------- GRADIENTES ----------------------------------- */
+    --gradient-primary: linear-gradient(135deg, #1b8754 0%, #1a5f7a 100%);
+    --gradient-hero: linear-gradient(135deg, rgba(27, 135, 84, 0.92) 0%, rgba(26, 95, 122, 0.88) 100%);
+    --gradient-soft: linear-gradient(180deg, #f7faf8 0%, #eef4f1 100%);
+
+    /* ------------------------- TIPOGRAFIA ----------------------------------- */
+    --font-heading: 'Montserrat', system-ui, -apple-system, sans-serif;
+    --font-body: 'Open Sans', system-ui, -apple-system, sans-serif;
+
+    /* Tamanhos base (escala modular 1.25) */
+    --fs-xs: 0.75rem;     /* 12px */
+    --fs-sm: 0.875rem;    /* 14px */
+    --fs-base: 1rem;      /* 16px */
+    --fs-md: 1.125rem;    /* 18px */
+    --fs-lg: 1.25rem;     /* 20px */
+    --fs-xl: 1.5rem;      /* 24px */
+    --fs-2xl: 1.875rem;   /* 30px */
+    --fs-3xl: 2.25rem;    /* 36px */
+    --fs-4xl: 3rem;       /* 48px */
+    --fs-5xl: 3.75rem;    /* 60px */
+
+    /* Pesos */
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+
+    /* Altura de linha */
+    --lh-tight: 1.2;
+    --lh-normal: 1.5;
+    --lh-relaxed: 1.7;
+
+    /* ------------------------- ESPAÇAMENTOS --------------------------------- */
+    --space-1: 0.25rem;   /* 4px */
+    --space-2: 0.5rem;    /* 8px */
+    --space-3: 0.75rem;   /* 12px */
+    --space-4: 1rem;      /* 16px */
+    --space-5: 1.5rem;    /* 24px */
+    --space-6: 2rem;      /* 32px */
+    --space-7: 2.5rem;    /* 40px */
+    --space-8: 3rem;      /* 48px */
+    --space-9: 4rem;      /* 64px */
+    --space-10: 5rem;     /* 80px */
+    --space-12: 6rem;     /* 96px */
+
+    /* ------------------------- BORDAS E SOMBRAS ----------------------------- */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-full: 9999px;
+
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+    --shadow-md: 0 4px 12px rgba(20, 50, 40, 0.08);
+    --shadow-lg: 0 10px 30px rgba(20, 50, 40, 0.12);
+    --shadow-xl: 0 20px 50px rgba(20, 50, 40, 0.18);
+
+    /* ------------------------- TRANSIÇÕES ----------------------------------- */
+    --transition-fast: 150ms ease;
+    --transition-base: 250ms ease;
+    --transition-slow: 400ms ease;
+
+    /* ------------------------- LAYOUT --------------------------------------- */
+    --container-max: 1200px;
+    --container-padding: 1.25rem;
+    --header-height: 80px;
+
+    /* ------------------------- Z-INDEX -------------------------------------- */
+    --z-header: 100;
+    --z-float: 200;
+    --z-modal: 300;
+}

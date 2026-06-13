@@ -1,0 +1,117 @@
+/* ==========================================================================
+   BASE CSS
+   Estilos globais aplicados a toda a página: tipografia, body, links.
+   ========================================================================== */
+
+html {
+    font-size: 100%; /* base 16px */
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: var(--fs-base);
+    line-height: var(--lh-normal);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+}
+
+/* ------------------------- TIPOGRAFIA GLOBAL ------------------------------- */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: var(--fw-bold);
+    line-height: var(--lh-tight);
+    color: var(--color-text);
+}
+
+h1 { font-size: var(--fs-4xl); }
+h2 { font-size: var(--fs-3xl); }
+h3 { font-size: var(--fs-xl); }
+h4 { font-size: var(--fs-lg); }
+
+p {
+    line-height: var(--lh-relaxed);
+    color: var(--color-text-muted);
+}
+
+strong {
+    font-weight: var(--fw-semibold);
+    color: var(--color-text);
+}
+
+a {
+    color: var(--color-primary);
+    transition: color var(--transition-base);
+}
+
+a:hover,
+a:focus-visible {
+    color: var(--color-primary-dark);
+}
+
+/* Foco visível para acessibilidade via teclado */
+:focus-visible {
+    outline: 3px solid var(--color-primary-light);
+    outline-offset: 2px;
+    border-radius: var(--radius-sm);
+}
+
+/* ------------------------- CONTAINER --------------------------------------- */
+.container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: var(--container-padding);
+}
+
+/* ------------------------- SELEÇÃO DE TEXTO ------------------------------- */
+::selection {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+/* ------------------------- UTILITÁRIOS DE ACESSIBILIDADE ------------------ */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ------------------------- ANIMAÇÃO REUTILIZÁVEL -------------------------- */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+[data-animate] {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 600ms ease, transform 600ms ease;
+}
+
+[data-animate].is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+[data-animate="fade-right"] { transform: translateX(-30px); }
+[data-animate="fade-right"].is-visible { transform: translateX(0); }
+
+[data-animate="fade-left"] { transform: translateX(30px); }
+[data-animate="fade-left"].is-visible { transform: translateX(0); }
+
+[data-animate="fade-up"].is-visible { transform: translateY(0); }
